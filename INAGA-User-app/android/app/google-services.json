@@ -1,0 +1,259 @@
+{
+  "project_info": {
+    "project_number": "805253936699",
+    "firebase_url": "https://inagallc-default-rtdb.firebaseio.com",
+    "project_id": "inagallc",
+    "storage_bucket": "inagallc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805253936699:android:b970f2f8141066bb96ce1e",
+        "android_client_info": {
+          "package_name": "com.backend.inagallc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "805253936699-6v2kn9tk1nsqec7qjsth76t4p9tfddpb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.backend.inagallc",
+            "certificate_hash": "caaaccc0b47635ed63d171177ea7de0cb2129c1e"
+          }
+        },
+        {
+          "client_id": "805253936699-6kq66h3a6gpa3ljb46egas17r0nicr7g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT_uiS07wtY6Ni9SCIZ2JB8RWEKWYgCos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "805253936699-6kq66h3a6gpa3ljb46egas17r0nicr7g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "805253936699-2jfqt1a1ucc4ord2gjf0tajgafesqsoa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sixamtech.hexariderider"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805253936699:android:7b492f092873993696ce1e",
+        "android_client_info": {
+          "package_name": "com.inaga.cab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "805253936699-4j4i1pst0dmub4k72ujtnvneou854dio.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.cab",
+            "certificate_hash": "487b29838853b4f2d189d58e74c3e9e769cfb77b"
+          }
+        },
+        {
+          "client_id": "805253936699-a5cthn0v6llfaseiabqqq6b1iu7b35e3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.cab",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "805253936699-cdupjcrp0siado9q0t1nsb4263j27j9a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.cab",
+            "certificate_hash": "fa54bf13a3023f57548f8b9e015c16a4bfd2bfe4"
+          }
+        },
+        {
+          "client_id": "805253936699-cfnotos39elvabjosdgcnbd2g5la0ogd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.cab",
+            "certificate_hash": "d26c53a327a4ed5f08a67c8cd8d0e016aacc0362"
+          }
+        },
+        {
+          "client_id": "805253936699-q6t13260d0mof2rpt4463dub1s31c0ac.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.cab",
+            "certificate_hash": "607ba3979671216e759dbbe082e9b92e29ed4fc5"
+          }
+        },
+        {
+          "client_id": "805253936699-6kq66h3a6gpa3ljb46egas17r0nicr7g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT_uiS07wtY6Ni9SCIZ2JB8RWEKWYgCos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "805253936699-6kq66h3a6gpa3ljb46egas17r0nicr7g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "805253936699-2jfqt1a1ucc4ord2gjf0tajgafesqsoa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sixamtech.hexariderider"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805253936699:android:ec1bcffc26ee336a96ce1e",
+        "android_client_info": {
+          "package_name": "com.inaga.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "805253936699-0cepafruov7df5kmffkhlr1cnene84vd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.customer",
+            "certificate_hash": "607ba3979671216e759dbbe0b2e9b92e29ed4fc5"
+          }
+        },
+        {
+          "client_id": "805253936699-81v9r0qo3tikvvgur325vaahinuap1nh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.customer",
+            "certificate_hash": "eadf00216d7ff6fe191d5f6d136a8071416f098b"
+          }
+        },
+        {
+          "client_id": "805253936699-g0lc2a004o421kcj6es6eng59jlc2ppm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.customer",
+            "certificate_hash": "0a341b40ac5448bd0ca6ad29a489aac4c1393584"
+          }
+        },
+        {
+          "client_id": "805253936699-k139ugcie4cdshavjvia3fdri624uv8c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.customer",
+            "certificate_hash": "f246de8798cefab14a1f548f3bff5455f4b88d39"
+          }
+        },
+        {
+          "client_id": "805253936699-rblqocvk0plsntrmct4nckkguseqc85e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.customer",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "805253936699-vq8mkj95cp0me1v2rogk2tebal7jqmg1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.customer",
+            "certificate_hash": "fee5dd9737dc807d04d24523bbb6f23165e4e4f1"
+          }
+        },
+        {
+          "client_id": "805253936699-6kq66h3a6gpa3ljb46egas17r0nicr7g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT_uiS07wtY6Ni9SCIZ2JB8RWEKWYgCos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "805253936699-6kq66h3a6gpa3ljb46egas17r0nicr7g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "805253936699-2jfqt1a1ucc4ord2gjf0tajgafesqsoa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sixamtech.hexariderider"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805253936699:android:3e890267f3a1264796ce1e",
+        "android_client_info": {
+          "package_name": "com.inaga.inagauser"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "805253936699-qjojbqik0q801qnq6u49tlkipetkg0p9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.inaga.inagauser",
+            "certificate_hash": "487b29838853b4f2d189d58e74c3e9e769cfb77b"
+          }
+        },
+        {
+          "client_id": "805253936699-6kq66h3a6gpa3ljb46egas17r0nicr7g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT_uiS07wtY6Ni9SCIZ2JB8RWEKWYgCos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "805253936699-6kq66h3a6gpa3ljb46egas17r0nicr7g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "805253936699-2jfqt1a1ucc4ord2gjf0tajgafesqsoa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sixamtech.hexariderider"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
